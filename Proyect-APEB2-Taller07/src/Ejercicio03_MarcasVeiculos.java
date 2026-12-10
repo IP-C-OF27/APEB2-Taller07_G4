@@ -2,8 +2,8 @@
 import java.util.Scanner;
 import java.util.Arrays;
 /**
- * Ejercicio 01: "Texto del enunciado del ejercicio/problema...."
- * @author NombreAutor
+ * Ejercicio 03: "Texto del enunciado del ejercicio/problema...."
+ * @author Steven Chamba, Katherin Macas
  * @version 1.0
  */
 
