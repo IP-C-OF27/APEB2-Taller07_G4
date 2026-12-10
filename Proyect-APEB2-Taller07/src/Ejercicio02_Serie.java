@@ -18,6 +18,7 @@ public class Ejercicio02_Serie {
         System.out.println("Ingrese el limite de la serie: ");
         lim = tcl.nextInt();
         System.out.println("Serie Fibonacci / Primos:");
+        System.out.println("");
         for (int i = 1; i <= lim; i++) {
             fib = num1 + num2;
             num2 = num1;
@@ -34,10 +35,7 @@ public class Ejercicio02_Serie {
                     primo++;
                 }
             }
-            System.out.print(fib + "/" + primo);
-            if (i < lim) {
-                System.out.print(", ");
-            }
+            System.out.print(fib + "/" + primo + ", ");
             primo++;
         }
         System.out.println("");
