@@ -40,13 +40,16 @@ public class Ejercicio02_Serie {
             }
             primo++;
         }
+        System.out.println("");
     }
 }
     
-
-
-
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * Ingrese el limite de la serie: 
+6
+Serie Fibonacci / Primos:
+1/2, 1/3, 2/5, 3/7, 5/11, 8/13
+BUILD SUCCESSFUL (total time: 3 seconds)
+
  */
