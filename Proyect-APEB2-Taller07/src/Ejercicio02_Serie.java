@@ -9,11 +9,11 @@ Construcción de programas usando arreglos unidimensionales
  * @version 1.0
  */
 
-public class Ejercicio02_Arreglos_Unidimensionales {
+public class Ejercicio02_Serie {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
         int lim, fib, cont;
-        int num1 = 1, num2 = 0;
+        int num1 = 0, num2 = 1;
         int primo = 2;
         System.out.println("Ingrese el limite de la serie: ");
         lim = tcl.nextInt();
