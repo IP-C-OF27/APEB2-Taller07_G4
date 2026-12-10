@@ -3,34 +3,36 @@
  * la media aritmética y cuantos están por debajo de la medía aritmética.
 
 int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
- * @author NombreAutor
+ * @author Steven Chamba, Katherin Macas 
  * @version 1.0
  */
 public class Ejercicio04_Arreglo {
     public static void main(String[] args) {
         int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
+        // 1. Sumar todos los elementos del arreglo
         int suma = 0;
         for (int i = 0; i < arreglo.length; i++) {
-            suma += arreglo[i];
+            suma = suma + arreglo[i];
         }
+        // 2. Calcular la media aritmética (usamos double para no perder decimales)
         double media = (double) suma / arreglo.length;
-        int arriba = 0;
-        int debajo = 0;
+        // 3. Contar cuántos están arriba y cuántos por debajo de la media
+        int arribaDeLaMedia = 0;
+        int debajoDeLaMedia = 0;
         for (int i = 0; i < arreglo.length; i++) {
             if (arreglo[i] > media) {
-                arriba++;
+                arribaDeLaMedia++;
             } else if (arreglo[i] < media) {
-                debajo++;
+                debajoDeLaMedia++;
             }
         }
         System.out.println("Suma total: " + suma);
+        System.out.println("Cantidad de elementos: " + arreglo.length);
         System.out.println("Media aritmética: " + media);
-        System.out.println("Elementos arriba de la media: " + arriba);
-        System.out.println("Elementos por debajo de la media: " + debajo);
+        System.out.println("Elementos arriba de la media: " + arribaDeLaMedia);
+        System.out.println("Elementos por debajo de la media: " + debajoDeLaMedia);
     }
-}
-    
-    
+} 
 
 
 
