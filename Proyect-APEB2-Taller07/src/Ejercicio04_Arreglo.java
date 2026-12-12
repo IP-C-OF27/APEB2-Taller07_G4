@@ -3,7 +3,7 @@
  * la media aritmética y cuantos están por debajo de la medía aritmética.
 
 int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
- * @author NombreAutor
+ * @author Steven Chamba y Katherine Macas
  * @version 1.0
  */
 public class Ejercicio04_Arreglo {
