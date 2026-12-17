@@ -19,9 +19,6 @@ de elementos, marcas que empiecen con las letras A, C, T."
 public class Ejercicio03_MarcasVeiculos {
     public static void main(String[] args) {
         Scanner tcl = new Scanner(System.in);
-        //sintaxis;
-        //
-        //tipoArreglo nombArr[] = new tipoArreglo[cantidadValores];
         int cont =0, lim;
         System.out.println("Deme el limite");
         lim = tcl.nextInt();

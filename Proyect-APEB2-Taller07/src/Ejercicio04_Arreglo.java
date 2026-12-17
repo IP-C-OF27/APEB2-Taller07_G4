@@ -43,5 +43,9 @@ public class Ejercicio04_Arreglo {
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * Suma: 124
+Media aritmetica: 9.538461538461538
+Elementos arriba de la media: 8
+Elementos debajo de la media: 5
+BUILD SUCCESSFUL (total time: 0 seconds)
  */
