@@ -12,7 +12,7 @@ permitir ingresar ese número de elementos.
 
 Considerar las siguientes excepciones, no se contabilizan dentro del número 
 de elementos, marcas que empiecen con las letras A, C, T."
- * @author Steven Chamba, Katherin Macas
+ * @author Steven Chamba, Katherine Macas
  * @version 1.0
  */
 
