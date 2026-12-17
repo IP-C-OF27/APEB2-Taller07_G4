@@ -27,7 +27,7 @@ Figura 3:
    *****
     ***
      *"
- * @author Steven Chamba, Katherin Macas 
+ * @author Steven Chamba, Katherine Macas 
  * @version 1.0
  */
 public class Ejercicio01_Figuras {

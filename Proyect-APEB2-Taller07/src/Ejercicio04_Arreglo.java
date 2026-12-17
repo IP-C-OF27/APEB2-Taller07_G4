@@ -6,7 +6,7 @@ int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
 <<<<<<< HEAD
  * @author Steven Chamba y Katherine Macas
 =======
- * @author Steven Chamba, Katherin Macas 
+ * @author Steven Chamba, Katherine Macas 
 >>>>>>> 8e6fd3b248011332586d0c9b08569bc16131f262
  * @version 1.0
  */
